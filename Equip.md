@@ -1,0 +1,8 @@
+## Membres del grup
+1. Pau Campaña Soler
+
+2. Edgar Ruben Pardo
+
+### Feina realitzada per cadascun dels membres
+
+Ambdos estudiants hem compartit i realitzat totes les tasques de l'enunciat. La comunicació i repartició d'aquestes ha estat fàcil, donat que ens coneixiem prèviament per haver estudiat junts a la UPC el grau en Engineria informàtica.
