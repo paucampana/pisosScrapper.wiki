@@ -2,13 +2,14 @@ Aquest programa es dedica a agafar habitatges de la pàgina web www.pisos.com, i
 
 1. *Accedir a la pàgina inicial*: En un primer lloc es fa una consulta a la pàgina www.pisos.com/venta/pisos-LLOC/. Amb aquesta consulta accedim al lloc web on es apareixen tots els pisos de la zona.
 
-ADJUNTAR IMATGE 1
+![pisos-home](https://user-images.githubusercontent.com/18561579/78503382-8631c680-7766-11ea-925d-9607e74aba41.PNG)
 
 En aquesta pàgina el que fem és utilitzar la llibreria Request (una libreria per HTTP) per tal de tenir tot el codi HTML de la pàgina, i així poder obtenir les diferents urls que  contenen el detall de cada habitatge.
 
 2. **Accedir a la pàgina de detall del pis**: Igual que hem fet anteriorment, obtenim el codi HTML del lloc web. Aquest cop ho fem utilitzant Selenium (una llibreria per automatizar crides en navegadors web). Utilitzem aquesta llibreria i no Request perque alguna de la informacio que volem extreure de l'habitatge es genera amb javaScript, pel que la llibreria Request no ens serveix. 
 
-Adjuntar imatge 2
+![pisos-detall](https://user-images.githubusercontent.com/18561579/78503386-8631c680-7766-11ea-8ecc-5f5a976123b1.PNG)
+
 
 Comentar que per fer el programa més eficient, hem implementat que aquesta extració d'informació es pugui fer de manera paral·lela per tal de que es pugui obtenir informació de diferents pisos en el mateix moment.
 
@@ -16,11 +17,11 @@ Comentar que per fer el programa més eficient, hem implementat que aquesta extr
 
 3.1.  **Fer log in**: Accedim a la pàgina de log in de www.pisos.com, i amb Selenium simulem el comportament d'un usuari. Entrem el nom i la contrassenya de l'usuari, i a continuació fem log in.
 
-IMATGE 3
+![pisos-login](https://user-images.githubusercontent.com/18561579/78503384-8631c680-7766-11ea-92fb-a85463e51471.PNG)
 
 3.2. **Indicar que ens agrada**: Un cop ja em fet log in, utilitzem Selenium per apretar en el cas de que no ho haguem fet previament al botó de *m'agrada*. 
 
-Imatge 4 
+![pisos-favorit](https://user-images.githubusercontent.com/18561579/78503381-85009980-7766-11ea-9a58-57c96224fc84.PNG)
 
 4. *fem append al dataframe dels objectes recopil·lats*
 
