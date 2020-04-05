@@ -4,9 +4,9 @@ El projecte consta de diferents fitxers que permeten la seva execució.
 
 **2. Main**: és l'arxiu principal i el punt d'entrada a l'execució. Aquest necessita d'importar l'arxiu de configuració per utilitzar les variables d'entorn i s'encarrega d'orquestrar l'execució cridant en cada punt del script a la classe que sigui necessària.
 
-**3. Houses**: és la classe del projecte encarregada d'executar el Selenium
+**3. Houses**: és la classe del projecte encarregada d'executar el Selenium, és a dir, hem abstraït la lògica de negoci en aquesta classe.
 
-**4. Sendmail** 
+**4. Sendmail**: és la classe encarregada d'enviar per correu mitjançant un servidor SMTP el *dataframe* generat a la bústia de correu desitjada.
 
 **5. config.py**: Aquest fitxer conté totes les variables d'entorn i permet parametritzar l'execució perquè s'executi d'un mode o un altre.
 | Atribut   |      Valor per defecte      |  Descripció |
