@@ -4,8 +4,8 @@ En aquesta s'apliquen tècniques de Web Scrapping per recopil·lar dades d'un ce
 
 Hem organitzat el contingut de la documentació de la següent manera:
 
-* [Equip](https://github.com/paucampana/pisosScrapper/wiki/Equip)
-* [Execució](https://github.com/paucampana/pisosScrapper/wiki/Com-executar-el-projecte%3F)
-* [Tecnologies](https://github.com/paucampana/pisosScrapper/wiki/Tecnologies-emprades)
-* [Fitxers](https://github.com/paucampana/pisosScrapper/wiki/Arxius)
+* [Membres de l'equip](https://github.com/paucampana/pisosScrapper/wiki/Equip)
+* [Com executar el projecte](https://github.com/paucampana/pisosScrapper/wiki/Com-executar-el-projecte%3F)
+* [Tecnologies utilitzads](https://github.com/paucampana/pisosScrapper/wiki/Tecnologies-emprades)
+* [Fitxers del projecte](https://github.com/paucampana/pisosScrapper/wiki/Arxius)
 * [Lògica de negoci](https://github.com/paucampana/pisosScrapper/wiki/L%C3%B2gica-de-negoci)
