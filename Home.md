@@ -9,4 +9,5 @@ Hem organitzat el contingut de la documentació de la següent manera:
 * [Tecnologies utilitzads](https://github.com/paucampana/pisosScrapper/wiki/Tecnologies-emprades)
 * [Fitxers del projecte](https://github.com/paucampana/pisosScrapper/wiki/Arxius)
 * [Lògica de negoci](https://github.com/paucampana/pisosScrapper/wiki/L%C3%B2gica-de-negoci)
+* [Respostes PRAC1](https://github.com/paucampana/pisosScrapper/wiki/Respostes-PRACTICA-1)
 * [Recursos](https://github.com/paucampana/pisosScrapper/wiki/Recursos)
