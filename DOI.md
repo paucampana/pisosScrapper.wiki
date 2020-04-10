@@ -1,0 +1,1 @@
+En el següent enllaç de [Zenodo](https://doi.org/10.5281/zenodo.3747646) es troba el nostre dataset amb una petita descripció.
