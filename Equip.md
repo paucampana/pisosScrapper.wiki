@@ -10,6 +10,6 @@ Ambdos estudiants hem compartit i realitzat totes les tasques de l'enunciat. La 
 Pel que fa el canal de comunicació, ens reuníem fent servir Google Hangouts quan era necessari fer seguiment o una tasca conjuntament.
 | Contribucions|   Signa   |
 |----------|:-------------:|
-| Recerca prèvia |  PC, RP |
-| Redacció de les respostes |  PC, RP | 
-| Desenvolupament codi  |  PC|
+| Recerca prèvia |  PC, EP |
+| Redacció de les respostes |  PC, EP | 
+| Desenvolupament codi  |  PC, EP|
