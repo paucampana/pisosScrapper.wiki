@@ -9,3 +9,4 @@
 * [Tecnologies](https://github.com/paucampana/pisosScrapper/wiki/Tecnologies-emprades)
 * [Fitxers](https://github.com/paucampana/pisosScrapper/wiki/Arxius)
 * [Lògica de negoci](https://github.com/paucampana/pisosScrapper/wiki/L%C3%B2gica-de-negoci)
+* [Recursos](https://github.com/paucampana/pisosScrapper/wiki/Recursos)
