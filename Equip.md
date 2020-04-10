@@ -12,4 +12,4 @@ Pel que fa el canal de comunicació, ens reuníem fent servir Google Hangouts qu
 |----------|:-------------:|
 | Recerca prèvia |  PC, RP |
 | Redacció de les respostes |  PC, RP | 
-| Desenvolupament codi  |  PC, RP |
+| Desenvolupament codi  |  PC|
