@@ -8,7 +8,7 @@ Els passos per executar el programa són:
 cd app
 pip3 install -r requirements
 ```
-2. Instalar pandas:
+2. Instal·lar pandas:
 ```
 pip3 install pandas
 ```
@@ -27,7 +27,7 @@ Els passos per executar el programa són:
 ```
 docker image build . --tag pisos
 ```
-2. Un cop esta construïda, executar el contenidor:
+2. Un cop està construïda, executar el contenidor:
 ```
 docker run pisos
 ```
